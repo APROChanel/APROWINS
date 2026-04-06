@@ -25,10 +25,12 @@ Credit By @aprochanelfake
 
 [Donate + - อัตโนมัติสําหรับปัญหาEasy Donate ไม่แจ้งถึงเชื่อมในSteamlabแล้วกรณีทํางานปกติก็ปิดไปได้เลย]
  อธิบาย : กรณีที่ถ้าบัญชีTipme กับ EasyDonate เชื่อมกับSteamlabอยู่แล้วมันจะแจ้งเตือนแต่กรณีไม่แจ้งเตือนในHistoryทําตามนั้น
-1.เข้าEasy Donate 
-2.ไปที่โซนผู้พัฒนา ใส่ให้ใส่Webhookลงไป
-3.Webhook คือ http://(ID คุณลูกค้า):3000/webhook/easydonate
-4.เสร็จสิ้น สามารถ เปิด/ปิด ได้นะครับ
+1.เข้า https://ngrok.com/
+2.โหลด โปรแกรม เป็นWindowนะครับ
+3.แล้วให้พิมพ์ในแถบค้นหาในคอมว่า ngrok จะขึ้นเป็น cmd
+4.Copy configuration ไปใส่ซึ่งตอนLoginหน้าเว็ปจะมีให้อยู่
+5.พิมพ์ ngrok http 3000 ถ้าถูกจะขึ้นเป็นลิ้งนึงด้านล่างให้ก็อบปี้ไว้
+6.ให้ลิ้งที่มันเจนเนเรตมาให้ แล้วใส่ด้านหลัง /webhook/easydonate ใน https://easydonate.app/dashboard/developer
 
 [⚙️ระบบตั้งค่าคําณวณโดเนท (EasyDonate & Streamlabs)]
 1.คูณแต้มการทํางานเป็นการคูณโดเนท ยกตัวอย่าง 
